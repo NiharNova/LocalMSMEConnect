@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Details | MSME Connect</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="nav-left">
+        <i class="fa-solid fa-store site-icon"></i>
+        <span class="brand">MSME Connect</span>
+        <span id="navGreeting" class="greeting">Welcome Guest</span>
+    </div>
+
+    <nav class="nav-center">
+        <a href="index.html" class="active">Home</a>
+        <a href="features.html">Features</a>
+        <a href="faqs.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+        <a href="login.html" class="btn outline" id="loginBtn">Login</a>
+        <a href="register.html" class="btn primary" id="signupBtn">Sign Up</a>
+        <a href="#" class="btn danger" id="logoutBtn" style="display:none;">Logout</a>
+    </div>
+
+</header>
+
+
+<!-- ================= DETAILS SECTION ================= -->
+<section class="details-container">
+
+    <div class="details-card">
+
+        <h1 id="title"></h1>
+
+        <div id="detailsBox" class="details-grid"></div>
+
+        <div class="details-actions">
+            <a href="search.html" class="btn outline">
+                ← Back to Search
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<script src="businessdetails.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

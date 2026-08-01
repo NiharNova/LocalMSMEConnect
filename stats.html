@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stats | MSME Connect</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <div class="nav-left">
+        <span class="brand">MSME Connect</span>
+        <span id="navGreeting" class="greeting">Welcome Guest</span>
+    </div>
+
+    <nav class="nav-center">
+        <a href="index.html" class="active">Home</a>
+        <a href="features.html">Features</a>
+        <a href="faqs.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+        <a href="login.html" class="btn outline" id="loginBtn">Login</a>
+        <a href="register.html" class="btn primary" id="signupBtn">Sign Up</a>
+        <a href="#" class="btn danger" id="logoutBtn" style="display:none;">Logout</a>
+    </div>
+
+</header>
+
+<div class="stats-container">
+
+    <h1> Business Dashboard</h1>
+
+    <!-- TOP CARDS -->
+    <div class="stats-cards">
+        <div class="card">
+            <h2 id="totalBusinesses">0</h2>
+            <p>Total Businesses</p>
+        </div>
+
+        <div class="card">
+            <h2 id="myBusinesses">0</h2>
+            <p>My Businesses</p>
+        </div>
+
+        
+    </div>
+
+    <!-- CHARTS -->
+    <div class="charts-grid">
+
+        <div class="chart-box">
+            <h3> Category Distribution</h3>
+            <canvas id="categoryChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3> Category Share</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="stats.js"></script>
+
+</body>
+<script src="app.js"></script>
+<script src="auth.js"></script>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | MSME Connect</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+
+
+<body>
+
+<!-- ================= LOGIN SECTION ================= -->
+<section class="login-section">
+
+    <div class="login-container">
+
+        <!-- LEFT SIDE (branding) -->
+        <div class="login-left">
+            <h1>MSME Connect</h1>
+            <p>Connect. Grow. Succeed.</p>
+        </div>
+
+        <!-- RIGHT SIDE (form) -->
+        <form id="loginForm" class="login-form" novalidate>
+
+            <h2>Welcome Back</h2>
+
+            <!-- USERNAME -->
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Enter username">
+                <small class="error" id="userError"></small>
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="input-group password-group">
+                <label>Password</label>
+                <div class="password-box">
+                    <input type="password" id="password" placeholder="Enter password">
+                    <i class="fa-solid fa-eye toggle-pass" onclick="togglePassword()"></i>
+                </div>
+                <small class="error" id="passError"></small>
+            </div>
+
+            <!-- BUTTON -->
+            <button type="submit" class="btn primary full">
+                Login
+            </button>
+
+            <!-- LINKS -->
+            <div class="login-links">
+                <a href="register.html">Create Account</a>
+                <a href="index.html">Back to Home</a>
+            </div>
+
+            <p id="loginMsg"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script src="login.js"></script>
+
+</body>
+</html>

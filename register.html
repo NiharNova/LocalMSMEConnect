@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up | MSME Connect</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="nav-left">
+        <i class="fa-solid fa-store site-icon"></i>
+        <span class="brand">MSME Connect</span>
+        <span id="navGreeting" class="greeting">Welcome Guest</span>
+    </div>
+
+    <nav class="nav-center">
+        <a href="index.html" class="active">Home</a>
+        <a href="features.html">Features</a>
+        <a href="faqs.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+        <a href="login.html" class="btn outline" id="loginBtn">Login</a>
+        <a href="register.html" class="btn primary" id="signupBtn">Sign Up</a>
+        <a href="#" class="btn danger" id="logoutBtn" style="display:none;">Logout</a>
+    </div>
+
+</header>
+
+<body>
+
+<!-- ================= SIGNUP SECTION ================= -->
+<section class="login-section">
+
+    <div class="login-container">
+
+        <!-- LEFT SIDE -->
+        <div class="login-left">
+            <h1>MSME Connect</h1>
+            <p>Create your account and start growing</p>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <form id="registerForm" class="login-form" novalidate>
+
+            <h2>Create Account</h2>
+
+            <!-- USERNAME -->
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="newUser" placeholder="Enter username">
+                <small class="error" id="userError"></small>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter email">
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="input-group password-group">
+                <label>Password</label>
+                <div class="password-box">
+                    <input type="password" id="newPass" placeholder="Enter password">
+                    <i class="fa-solid fa-eye toggle-pass"
+                       onclick="togglePassword('newPass', this)"></i>
+                </div>
+                <small class="error" id="passError"></small>
+            </div>
+
+            <!-- CONFIRM PASSWORD -->
+            <div class="input-group password-group">
+                <label>Confirm Password</label>
+                <div class="password-box">
+                    <input type="password" id="confirmPass" placeholder="Confirm password">
+                    <i class="fa-solid fa-eye toggle-pass"
+                       onclick="togglePassword('confirmPass', this)"></i>
+                </div>
+                <small class="error" id="confirmError"></small>
+            </div>
+
+            <!-- BUTTON -->
+            <button type="submit" class="btn primary full">
+                Sign Up
+            </button>
+
+            <!-- LINKS -->
+            <div class="login-links">
+                <a href="login.html">Already have account?</a>
+                <a href="index.html">Back to Home</a>
+            </div>
+
+            <p id="registerMsg"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script src="register.js"></script>
+
+</body>
+</html>

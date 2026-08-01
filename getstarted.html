@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register Business | MSME Connect</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="nav-left">
+        <i class="fa-solid fa-store site-icon"></i>
+        <span class="brand">MSME Connect</span>
+        <span id="navGreeting" class="greeting">Welcome Guest</span>
+    </div>
+
+    <nav class="nav-center">
+        <a href="index.html" class="active">Home</a>
+        <a href="features.html">Features</a>
+        <a href="faqs.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+        <a href="login.html" class="btn outline" id="loginBtn">Login</a>
+        <a href="register.html" class="btn primary" id="signupBtn">Sign Up</a>
+        <a href="#" class="btn danger" id="logoutBtn" style="display:none;">Logout</a>
+    </div>
+
+</header>
+
+
+<!-- ================= FORM ================= -->
+<section class="form-section">
+
+<form id="businessForm" class="business-form" novalidate>
+
+<h2><i class="fa-solid fa-briefcase"></i> Register Your Business</h2>
+<p class="form-sub">Fill all details carefully to list your business</p>
+
+<!-- BASIC INFO -->
+<div class="form-block">
+<h3>Basic Information</h3>
+
+<div class="input-group">
+<label>Business Name</label>
+<input type="text" id="bname">
+<small class="error" id="bnameError"></small>
+</div>
+
+<div class="input-group">
+<label>Owner Name</label>
+<input type="text" id="owner">
+<small class="error" id="ownerError"></small>
+</div>
+
+<div class="input-group">
+<label>Category</label>
+<select id="category">
+<option value="">Select Category</option>
+<option>Restaurant</option>
+<option>Clothing</option>
+<option>Electronics</option>
+<option>Medical</option>
+<option>Services</option>
+</select>
+<small class="error" id="categoryError"></small>
+</div>
+
+</div>
+
+
+<!-- CONTACT -->
+<div class="form-block">
+<h3>Contact Details</h3>
+
+<div class="input-group">
+<label>Email</label>
+<input type="email" id="email">
+<small class="error" id="emailError"></small>
+</div>
+
+<div class="input-group">
+<label>Phone</label>
+<input type="text" id="phone">
+<small class="error" id="phoneError"></small>
+</div>
+
+</div>
+
+
+<!-- BUSINESS DETAILS -->
+<div class="form-block">
+<h3>Business Details</h3>
+
+<div class="input-group">
+<label>Business Type</label>
+<div class="radio-group">
+<label><input type="radio" name="btype" value="Shop"> Shop</label>
+<label><input type="radio" name="btype" value="Service"> Service</label>
+<label><input type="radio" name="btype" value="Online"> Online</label>
+</div>
+<small class="error" id="btypeError"></small>
+</div>
+
+<div class="input-group">
+<label>Services Offered</label>
+<div class="checkbox-group">
+<label><input type="checkbox" name="services" value="Home Delivery"> Home Delivery</label>
+<label><input type="checkbox" name="services" value="Pickup"> Pickup</label>
+<label><input type="checkbox" name="services" value="Online Payment"> Online Payment</label>
+
+</div>
+<small class="error" id="servicesError"></small>
+</div>
+
+<div class="input-group">
+<label>Address</label>
+<textarea id="address"></textarea>
+<small class="error" id="addressError"></small>
+</div>
+
+</div>
+
+<div class="form-block">
+<h3>Additional Info</h3>
+
+<div class="input-group">
+<label>Pincode</label>
+<input type="text" id="pincode">
+<small class="error" id="pincodeError"></small>
+</div>
+
+<div class="input-group">
+<label>Opening Hours</label>
+<input type="text" id="timing">
+<small class="error" id="timingError"></small>
+</div>
+
+<div class="input-group">
+<label>Website</label>
+<input type="url" id="website">
+<small class="error" id="websiteError"></small>
+</div>
+
+<div class="input-group">
+<label>Google Maps Link</label>
+<input type="url" id="map">
+<small class="error" id="mapError"></small>
+</div>
+
+<div class="input-group">
+<label>Upload Logo</label>
+<input type="file" id="logo">
+<img id="logoPreview" style="display:none;width:80px;margin-top:10px;">
+</div>
+
+<div class="input-group">
+<label>Description</label>
+<textarea id="desc"></textarea>
+<small class="error" id="descError"></small>
+</div>
+
+</div>
+
+
+<!-- TERMS -->
+<div class="input-group checkbox-inline">
+
+  <div class="confirm-box">
+    <input type="checkbox" id="agree">
+    <label for="agree">I confirm all information is correct</label>
+  </div>
+
+  <small class="error" id="agreeError"></small>
+
+</div>
+<!-- BUTTONS -->
+
+
+
+<button type="submit" class="btn primary full">
+Submit Business
+</button>
+
+<button type="button" class="btn outline full" onclick="window.location='index.html'">
+Back to Home
+</button>
+
+<p id="successMsg"></p>
+
+</form>
+
+</section>
+
+
+
+<script>
+const logoInput=document.getElementById("logo");
+const preview=document.getElementById("logoPreview");
+
+logoInput.addEventListener("change",function(){
+    const file=this.files[0];
+    if(file){
+        preview.src=URL.createObjectURL(file);
+        preview.style.display="block";
+    }
+});
+</script>
+<script src="auth.js"></script>
+<script src="getstarted.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | MSME Connect</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+<!--  NAVBAR -->
+<header class="navbar">
+
+    <div class="nav-left">
+        <span class="brand">MSME Connect</span>
+        <span id="navGreeting" class="greeting">Welcome Guest</span>
+    </div>
+
+    <nav class="nav-center">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="faqs.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+        <a href="login.html" class="btn outline" id="loginBtn">Login</a>
+        <a href="register.html" class="btn primary" id="signupBtn">Sign Up</a>
+        <a href="#" class="btn danger" id="logoutBtn" style="display:none;">Logout</a>
+    </div>
+
+</header>
+
+
+
+<!-- ================= HERO ================= -->
+<section class="hero" style="height: 45vh;">
+
+    <div class="hero-content">
+        <h1>Contact Us</h1>
+        <p class="hero-sub">We’d love to hear from you</p>
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- LEFT INFO -->
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+            <p>Have questions or need help? Reach out anytime.</p>
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>India</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <span>support@msmeconnect.com</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 9876543210</span>
+            </div>
+
+        </div>
+
+        <!-- RIGHT FORM -->
+        <form id="contactForm" class="contact-form">
+
+            <h2>Send a Message</h2>
+
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name">
+                <small class="error" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Email Address">
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="subject" placeholder="Subject">
+                <small class="error" id="subjectError"></small>
+            </div>
+
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+                <small class="error" id="msgError"></small>
+            </div>
+
+            <button type="submit" class="btn primary full">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+
+            <p id="statusMsg"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-left">
+            <h3>MSME Connect</h3>
+            <p>Helping businesses grow digitally.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="faqs.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 MSME Connect</p>
+    </div>
+
+</footer>
+
+
+<script src="contact.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>
